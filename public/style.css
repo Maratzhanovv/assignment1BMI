@@ -1,0 +1,43 @@
+body {
+  max-width: 380px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  font: 18px/1.5 Arial, sans-serif;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+input,
+button {
+  padding: 10px;
+  font: inherit;
+}
+
+button {
+  background: #214f70;
+  color: white;
+  cursor: pointer;
+}
+
+p {
+  padding: 10px;
+}
+
+.Underweight {
+  background: lightblue;
+}
+
+.Normal {
+  background: lightgreen;
+}
+
+.Overweight {
+  background: khaki;
+}
+
+.Obese {
+  background: lightcoral;
+}
